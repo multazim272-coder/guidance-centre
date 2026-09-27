@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guidance Centre | Quality Education with Islamic Values</title>
+
+<meta name="description" content="Guidance Centre provides quality coaching for Class 5 to 12 with Islamic values, experienced teachers, small batches and individual attention.">
+
+<meta name="keywords" content="Guidance Centre, Coaching Centre, Arabic, Science, Bengali, English, Quran, Tajweed">
+
+<style>
+
+/* =====================
+   GLOBAL STYLE
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Segoe UI',Arial,sans-serif;
+    background:#f8faf7;
+    color:#222;
+
+}
+
+
+:root{
+
+    --green:#086b3c;
+    --darkgreen:#064d2c;
+    --gold:#d4af37;
+    --white:#ffffff;
+
+}
+
+
+section{
+
+    padding:70px 8%;
+
+}
+
+
+h2{
+
+    text-align:center;
+    color:var(--green);
+    font-size:35px;
+    margin-bottom:40px;
+
+}
+
+
+/* =====================
+ NAVBAR
+===================== */
+
+
+header{
+
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 15px #0002;
+
+}
+
+
+.navbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+
+}
+
+
+.logo{
+
+    font-size:26px;
+    font-weight:bold;
+    color:var(--green);
+
+}
+
+
+.logo span{
+
+    color:var(--gold);
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+    gap:25px;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+
+}
+
+
+.nav-links a:hover{
+
+    color:var(--green);
+
+}
+
+
+
+/* =====================
+ HERO SECTION
+===================== */
+
+
+.hero{
+
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    background:
+    linear-gradient(#086b3ccc,#064d2ccc),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7")
+    center/cover;
+
+
+    color:white;
+
+}
+
+
+
+.hero h1{
+
+    font-size:55px;
+    animation:fade 1s;
+
+}
+
+
+
+.hero p{
+
+    font-size:22px;
+    margin:20px 0;
+
+}
+
+
+
+.btn{
+
+    display:inline-block;
+    padding:15px 30px;
+    border-radius:30px;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+
+.primary{
+
+    background:var(--gold);
+    color:black;
+
+}
+
+
+.secondary{
+
+    border:2px solid white;
+    color:white;
+
+}
+
+
+
+.highlight{
+
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+
+}
+
+
+.highlight div{
+
+    background:white;
+    color:#333;
+    padding:15px 20px;
+    border-radius:25px;
+
+}
+
+
+
+/* =====================
+ CARDS
+===================== */
+
+
+.container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
+}
+
+
+
+.card{
+
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 25px #0001;
+    transition:.4s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.card h3{
+
+    color:var(--green);
+    margin-bottom:15px;
+
+}
+
+
+
+/* =====================
+ ABOUT
+===================== */
+
+
+.about-text{
+
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+
+}
+
+
+
+/* =====================
+ COURSES
+===================== */
+
+
+.course-card{
+
+    text-align:center;
+
+}
+
+
+.course-card i{
+
+    font-size:40px;
+    color:var(--gold);
+
+}
+
+
+
+/* =====================
+ MOBILE
+===================== */
+
+
+@media(max-width:768px){
+
+
+.navbar{
+
+    flex-direction:column;
+
+}
+
+
+.nav-links{
+
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+
+}
+
+
+.hero h1{
+
+    font-size:35px;
+
+}
+
+
+section{
+
+    padding:50px 5%;
+
+}
+
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+Guidance <span>Centre</span>
+</div>
+
+
+<div class="nav-links">
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#teachers">Teachers</a>
+<a href="#admission">Admission</a>
+<a href="#fees">Fees</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+
+</div>
+
+</header>
+
+
+
+
+<!-- HERO -->
+
+
+<section class="hero" id="home">
+
+<div>
+
+
+<h1>
+Admissions Open for 2027
+</h1>
+
+
+<p>
+Join Guidance Centre for Quality Education with Values
+</p>
+
+
+
+<a class="btn primary" href="#admission">
+Apply for Admission
+</a>
+
+
+<a class="btn secondary" href="#contact">
+Contact Us
+</a>
+
+
+
+<div class="highlight">
+
+
+<div>
+📚 Classes Start From 5 January
+</div>
+
+
+<div>
+💻 Online & Offline Classes
+</div>
+
+
+<div>
+⭐ Limited Seats Available
+</div>
+
+
+<div>
+👨‍🎓 Only 6 Students Per Class
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+
+
+<section id="about">
+
+
+<h2>
+About Us
+</h2>
+
+
+<div class="about-text">
+
+
+Guidance Centre provides quality coaching education for
+<strong>Class 5 to 12</strong> with experienced teachers,
+small batch system, individual attention and academic excellence.
+
+
+<br><br>
+
+
+Our mission is to provide modern education with Islamic values,
+discipline, moral development and a strong foundation for students.
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- COURSES -->
+
+
+<section id="courses">
+
+
+<h2>
+Our Courses
+</h2>
+
+
+
+<div class="container">
+
+
+<div class="card course-card">
+
+<h3>
+Class 5 & 6
+</h3>
+
+<p>
+All Subjects
+</p>
+
+</div>
+
+
+
+<div class="card course-card">
+
+<h3>
+Class 7 & 8
+</h3>
+
+<p>
+All Subjects
+</p>
+
+</div>
+
+
+
+
+<div class="card course-card">
+
+<h3>
+Class 9 & 10
+</h3>
+
+<p>
+All Subjects<br>
+</p>
+
+</div>
+
+
+
+
+<div class="card course-card">
+
+<h3>
+Class 11 & 12
+</h3>
+
+<p>
+All Subjects<br>
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- ADDITIONAL COURSES -->
+
+<section>
+
+<h2>
+Additional Courses
+</h2>
+
+
+<div class="container">
+
+
+<div class="card course-card">
+
+<h3>
+🗣 Spoken Arabic
+</h3>
+
+<p>
+Practical Arabic Speaking Training
+</p>
+
+<h3>
+₹500
+</h3>
+
+
+
+</div>
+
+<div class="card course-card">
+
+<h3>
+🗣 Spoken English
+</h3>
+
+<p>
+Practical English Speaking Course
+</p>
+
+<h3>
+₹600
+</h3>
+
+
+
+</div>
+
+
+
+<div class="card course-card">
+
+<h3>
+📖 Tajweed Quran
+</h3>
+
+<p>
+Learn Quran with Proper Tajweed
+</p>
+
+<h3>
+₹500
+</h3>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- TEACHERS -->
+
+
+<section id="teachers">
+
+
+<h2>
+Our Teachers
+</h2>
+
+
+
+<div class="container">
+
+
+
+<div class="card">
+
+<h3>
+Md Ahsanullah Qasemi
+</h3>
+
+<p>
+B.A. & M.A. & B.Ed in Arabic Language
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Abu Ibrahim M A H Multazim Ansary
+</h3>
+
+<p>
+B.A. in Islamic Theology
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+Md Abul Atif Halder
+</h3>
+
+<p>
+B.A. in Arabic Language
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- WHY CHOOSE US -->
+
+
+<section>
+
+
+<h2>
+Why Choose Us
+</h2>
+
+
+
+<div class="container">
+
+
+<div class="card">
+
+<h3>
+👨‍🏫 Experienced Teachers
+</h3>
+
+<p>
+Qualified teachers with professional teaching methods.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+👥 Small Batch System
+</h3>
+
+<p>
+Only 6 students per class for better learning.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+🎯 Individual Attention
+</h3>
+
+<p>
+Special care for every student's improvement.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+📅 Weekly 2 Days
+</h3>
+
+<p>
+Flexible learning schedule.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+🌅 Morning & Evening Classes
+</h3>
+
+<p>
+Choose your suitable timing.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+💰 Affordable Fees
+</h3>
+
+<p>
+Quality education at reasonable cost.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FEES -->
+
+
+<section id="fees">
+
+
+<h2>
+Monthly Fees
+</h2>
+
+
+
+<div class="card">
+
+
+<table style="width:100%; border-collapse:collapse; text-align:center;">
+
+
+<tr style="background:#086b3c;color:white;">
+
+<th style="padding:15px;">
+Class
+</th>
+
+<th>
+Fee
+</th>
+
+</tr>
+
+
+
+<tr>
+
+<td style="padding:15px;border-bottom:1px solid #ddd;">
+Class 5 & 6
+</td>
+
+<td>
+₹500
+</td>
+
+</tr>
+
+
+
+<tr>
+
+<td style="padding:15px;border-bottom:1px solid #ddd;">
+Class 7 & 8
+</td>
+
+<td>
+₹600
+</td>
+
+</tr>
+
+
+
+<tr>
+
+<td style="padding:15px;border-bottom:1px solid #ddd;">
+Class 9 & 10
+</td>
+
+<td>
+₹800
+</td>
+
+</tr>
+
+
+
+
+<tr>
+
+<td style="padding:15px;">
+Class 11 & 12
+</td>
+
+<td>
+₹900
+</td>
+
+</tr>
+
+
+
+</table>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- PREMIUM ADMISSION FORM -->
+
+<style>
+
+.admission-premium{
+
+background:linear-gradient(145deg,#ffffff,#f5faf6);
+padding:35px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+
+.admission-header{
+
+text-align:center;
+margin-bottom:35px;
+
+}
+
+
+.admission-header h3{
+
+font-size:30px;
+color:#086b3c;
+
+}
+
+
+.admission-header p{
+
+color:#666;
+font-size:16px;
+
+}
+
+
+
+.form-title-box{
+
+margin:30px 0 20px;
+padding:12px 20px;
+background:#086b3c;
+border-radius:12px;
+
+}
+
+
+.form-title-box h3{
+
+color:white;
+font-size:20px;
+
+}
+
+
+
+
+.premium-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+
+}
+
+
+
+
+.premium-grid div{
+
+display:flex;
+flex-direction:column;
+
+}
+
+
+
+
+.premium-grid label{
+
+font-weight:600;
+color:#086b3c;
+margin-bottom:8px;
+
+}
+
+
+
+.premium-grid input,
+.premium-grid select{
+
+padding:15px;
+border-radius:12px;
+border:1px solid #ddd;
+font-size:15px;
+outline:none;
+transition:.3s;
+
+}
+
+
+
+.premium-grid input:focus,
+.premium-grid select:focus{
+
+border-color:#d4af37;
+box-shadow:0 0 12px #d4af3740;
+
+}
+
+
+
+
+.confirmation{
+
+margin:25px 0;
+font-size:15px;
+
+}
+
+
+
+.premium-submit{
+
+width:100%;
+padding:17px;
+border:none;
+border-radius:35px;
+background:#086b3c;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+
+}
+
+
+
+.premium-submit:hover{
+
+background:#d4af37;
+color:black;
+
+}
+
+
+
+</style>
+
+
+
+<section id="admission">
+
+
+<h2>
+Online Admission Form
+</h2>
+
+
+
+<div class="card admission-premium">
+
+
+<div class="admission-header">
+
+<h3>
+🎓 Guidance Centre Admission Portal
+</h3>
+
+<p>
+Quality Education with Islamic Values
+</p>
+
+</div>
+
+
+
+
+
+<form id="admissionForm">
+
+
+
+<div class="form-title-box">
+<h3>👨‍🎓 Student Information</h3>
+</div>
+
+
+
+<div class="premium-grid">
+
+
+<div>
+<label>Student Full Name</label>
+<input type="text" placeholder="Student Full Name" required>
+</div>
+
+
+
+<div>
+<label>Father's Name</label>
+<input type="text" placeholder="Father's Name" required>
+</div>
+
+
+
+<div>
+<label>Mother's Name</label>
+<input type="text" placeholder="Mother's Name" required>
+</div>
+
+
+
+<div>
+<label>Mobile Number (Optional)</label>
+<input type="tel" placeholder="Mobile Number">
+</div>
+
+
+
+<div>
+<label>Parent's Mobile Number</label>
+<input type="tel" placeholder="Parent Mobile Number" required>
+</div>
+
+
+
+<div>
+<label>Email Address</label>
+<input type="email" placeholder="Email Address">
+</div>
+
+
+
+<div>
+<label>Date of Birth</label>
+<input type="date">
+</div>
+
+
+
+<div>
+<label>Gender</label>
+
+<select>
+
+<option>Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+
+</select>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="form-title-box">
+<h3>📚 Academic Information</h3>
+</div>
+
+
+
+
+<div class="premium-grid">
+
+
+
+<div>
+<label>School Name</label>
+<input type="text" placeholder="School Name">
+</div>
+
+
+
+
+
+
+
+
+
+
+<div>
+<label>Class Seeking Admission</label>
+
+<select>
+
+<option>Select Class</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+<option>Class 11</option>
+<option>Class 12</option>
+
+</select>
+
+</div>
+
+
+
+
+
+
+
+
+<div>
+<label>Additional Course</label>
+
+<select>
+
+<option>Select Additional Course</option>
+<option>Tajweed Quran</option>
+<option>Spoken Arabic</option>
+<option>Spoken English</option>
+
+
+</select>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-title-box">
+<h3>🏠 Address Information</h3>
+</div>
+
+
+
+
+<div class="premium-grid">
+
+
+<div>
+<label>Village</label>
+<input type="text" placeholder="Village">
+</div>
+
+
+
+<div>
+<label>Post Office</label>
+<input type="text" placeholder="Post Office">
+</div>
+
+
+
+<div>
+<label>Police Station</label>
+<input type="text" placeholder="Police Station">
+</div>
+
+
+
+<div>
+<label>District</label>
+<input type="text" placeholder="District">
+</div>
+
+
+
+<div>
+<label>State</label>
+<input type="text" placeholder="State">
+</div>
+
+
+
+<div>
+<label>PIN Code</label>
+<input type="number" placeholder="PIN Code">
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="confirmation">
+
+<input type="checkbox" required>
+
+I confirm that all the information provided is correct.
+
+</div>
+
+
+
+
+
+<button class="premium-submit" type="submit">
+
+Submit Admission Form
+
+</button>
+
+
+
+</form>
+
+
+
+<div id="successMessage" style="display:none;color:green;text-align:center;margin-top:20px;">
+
+Thank you! Your admission form has been submitted successfully.
+We will contact you shortly.
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+
+<h2>
+Contact Us
+</h2>
+
+
+<div class="container">
+
+
+
+<div class="card">
+
+<h3>
+📍 Address
+</h3>
+
+
+<p>
+Furfura Sharif (Near Khatun More)
+<br>
+Jangipara, Hooghly – 712706
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+📞 Phone
+</h3>
+
+
+<p>
+8167094269
+<br>
+7001256392
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+✉ Email
+</h3>
+
+
+<p>
+guidancecentree@gmail.com
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<br><br>
+
+
+
+<center>
+
+
+<a class="btn primary"
+href="https://wa.me/918167094269">
+
+WhatsApp Us
+
+</a>
+
+
+
+<a class="btn primary"
+href="tel:8167094269">
+
+Call Now
+
+</a>
+
+
+
+<a class="btn primary"
+href="mailto:guidancecentre@gmail.com">
+
+Email Us
+
+</a>
+
+
+
+</center>
+
+
+
+
+<br><br>
+
+
+
+<!-- GOOGLE MAP -->
+
+
+<div class="card">
+
+
+<iframe
+
+src="https://maps.google.com/maps?q=Furfura%20Sharif%20West%20Bengal&t=&z=13&ie=UTF8&iwloc=&output=embed"
+
+width="100%"
+
+height="350"
+
+style="border:0;border-radius:20px;"
+
+loading="lazy">
+
+</iframe>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer style="background:#064d2c;color:white;padding:40px 8%;text-align:center;">
+
+
+
+<h2 style="color:white;">
+Guidance Centre
+</h2>
+
+
+<p>
+Quality Education with Islamic Values
+</p>
+
+
+
+<br>
+
+
+<div>
+
+
+<a href="#home" style="color:white;text-decoration:none;margin:10px;">
+Home
+</a>
+
+
+<a href="#about" style="color:white;text-decoration:none;margin:10px;">
+About
+</a>
+
+
+<a href="#courses" style="color:white;text-decoration:none;margin:10px;">
+Courses
+</a>
+
+
+<a href="#admission" style="color:white;text-decoration:none;margin:10px;">
+Admission
+</a>
+
+
+<a href="#contact" style="color:white;text-decoration:none;margin:10px;">
+Contact
+</a>
+
+
+</div>
+
+
+<br>
+
+
+<a href="#admission" 
+class="btn primary">
+
+Apply Admission
+
+</a>
+
+
+<br><br>
+
+
+<p>
+
+© 2027 Guidance Centre. All Rights Reserved.
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+
+<script>
+
+document
+.getElementById("admissionForm")
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+
+let name = document.querySelector('input[placeholder="Student Full Name"]').value;
+
+let father = document.querySelector('input[placeholder="Father\'s Name"]').value;
+
+let mother = document.querySelector('input[placeholder="Mother\'s Name"]').value;
+
+let mobile = document.querySelector('input[placeholder="Mobile Number (Optional)"]').value;
+
+let parentMobile = document.querySelector('input[placeholder="Parent\'s Mobile Number"]').value;
+
+let email = document.querySelector('input[placeholder="Email Address"]').value;
+
+let dob = document.querySelector('input[type="date"]').value;
+
+let school = document.querySelector('input[placeholder="School Name"]').value;
+
+let subject = document.querySelector('input[placeholder="Subject Selection"]').value;
+
+let village = document.querySelector('input[placeholder="Village"]').value;
+
+let post = document.querySelector('input[placeholder="Post Office"]').value;
+
+let police = document.querySelector('input[placeholder="Police Station"]').value;
+
+let district = document.querySelector('input[placeholder="District"]').value;
+
+let state = document.querySelector('input[placeholder="State"]').value;
+
+let pin = document.querySelector('input[placeholder="PIN Code"]').value;
+
+
+
+let currentClass = document.querySelectorAll("select")[1].value;
+
+let admissionClass = document.querySelectorAll("select")[2].value;
+
+let gender = document.querySelectorAll("select")[0].value;
+
+let additional = document.querySelectorAll("select")[3].value;
+
+
+
+let message = 
+"📚 *Guidance Centre Admission Form*%0A%0A"+
+
+"👤 Student Name: "+name+"%0A"+
+"👨 Father Name: "+father+"%0A"+
+"👩 Mother Name: "+mother+"%0A"+
+"📱 Mobile: "+mobile+"%0A"+
+"📞 Parent Mobile: "+parentMobile+"%0A"+
+"✉ Email: "+email+"%0A"+
+"🎂 Date of Birth: "+dob+"%0A"+
+"⚥ Gender: "+gender+"%0A"+
+"🏫 School: "+school+"%0A"+
+"📖 Current Class: "+currentClass+"%0A"+
+"🎓 Admission Class: "+admissionClass+"%0A"+
+"📚 Subject: "+subject+"%0A"+
+"🗣 Additional Course: "+additional+"%0A%0A"+
+
+"🏠 Address:%0A"+
+"Village: "+village+"%0A"+
+"Post: "+post+"%0A"+
+"Police Station: "+police+"%0A"+
+"District: "+district+"%0A"+
+"State: "+state+"%0A"+
+"PIN: "+pin;
+
+
+
+let whatsappNumber="918167094269";
+
+
+window.open(
+"https://wa.me/"+whatsappNumber+"?text="+message,
+"_blank"
+);
+
+
+
+});
+
+
+</script>
+
+
+
+
+
+</body>
+
+</html>
